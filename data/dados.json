@@ -1,0 +1,42 @@
+[
+    {
+        "id": "c_exemplo1",
+        "nome": "Ana Carolina Silva",
+        "telefone": "(11) 98765-4321",
+        "email": "ana.silva@email.com",
+        "endereco": "Rua das Flores, 123 - São Paulo\/SP",
+        "obs": "Amiga da faculdade"
+    },
+    {
+        "id": "c_exemplo2",
+        "nome": "Bruno Souza",
+        "telefone": "(11) 91234-5678",
+        "email": "bruno.souza@email.com",
+        "endereco": "",
+        "obs": ""
+    },
+    {
+        "id": "c_exemplo3",
+        "nome": "Carlos Alberto Lima",
+        "telefone": "(21) 99876-5432",
+        "email": "carlos.lima@email.com",
+        "endereco": "Av. Atlântica, 500 - Rio de Janeiro\/RJ",
+        "obs": "Contato do trabalho"
+    },
+    {
+        "id": "c_6a29c67d3c6200.91338594",
+        "nome": "ruth Cavalcate",
+        "telefone": "(48) 98447-0122",
+        "email": "ruthturbano17@gmail.com",
+        "endereco": "ruthdas 1333",
+        "obs": "casa 103"
+    },
+    {
+        "id": "c_6a29c762960032.20809128",
+        "nome": "Gabriela",
+        "telefone": "(48) 98847-0122",
+        "email": "ruthturbano17@gmail.com",
+        "endereco": "Rua das tainhotas 133",
+        "obs": "Casa 01"
+    }
+]
